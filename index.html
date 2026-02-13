@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="km">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ជូនចំពោះ អូននិ ❤️ - ពីបង សុភត្រា</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@300;400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Kantumruy Pro', sans-serif;
+            background: #fff1f2;
+            color: #4b5563;
+            scroll-behavior: smooth;
+            overflow-x: hidden;
+        }
+        
+        .text-gradient {
+            background: linear-gradient(to right, #db2777, #e11d48, #be123c);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        
+        .glass {
+            background: rgba(255, 255, 255, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 182, 193, 0.5);
+            box-shadow: 0 8px 32px 0 rgba(219, 39, 119, 0.1);
+        }
+        
+        .hero-profile {
+            width: 320px;
+            height: 400px;
+            object-fit: contain;
+            background: #fff;
+            border-radius: 2rem;
+            border: 6px solid transparent;
+            background: linear-gradient(135deg, #f9a8d4, #f472b6, #e11d48, #be123c);
+            background-clip: padding-box, border-box;
+            box-shadow: 0 10px 32px 0 rgba(219, 39, 119, 0.18), 0 2px 8px 0 rgba(255, 182, 193, 0.15);
+            padding: 6px;
+            animation: floating 3s ease-in-out infinite;
+        }
+        
+        @keyframes floating {
+            0%,
+            100% {
+                transform: translateY(0) rotate(0deg);
+            }
+            50% {
+                transform: translateY(-15px) rotate(2deg);
+            }
+        }
+        
+        .reason-card {
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        }
+        
+        .reason-card:hover {
+            transform: scale(1.05);
+            background: white;
+            border-color: #fb7185;
+        }
+        
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: all 1s ease-out;
+        }
+        
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        
+        .particle {
+            position: fixed;
+            pointer-events: none;
+            z-index: 0;
+            animation: moveUp 10s linear infinite;
+        }
+        
+        @keyframes moveUp {
+            from {
+                transform: translateY(100vh) rotate(0deg);
+                opacity: 1;
+            }
+            to {
+                transform: translateY(-10vh) rotate(360deg);
+                opacity: 0;
+            }
+        }
+        
+        #love-modal {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.5);
+            backdrop-filter: blur(5px);
+            z-index: 1000;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .love-letter-line {
+            display: block;
+            margin-bottom: 1rem;
+            line-height: 1.8;
+        }
+    </style>
+    </style>
+    <style>
+        .falling-emoji {
+            position: fixed;
+            top: -50px;
+            font-size: 2rem;
+            pointer-events: none;
+            z-index: 1;
+            animation: fall-emoji linear infinite;
+        }
+        
+        @keyframes fall-emoji {
+            to {
+                transform: translateY(110vh) rotate(360deg);
+                opacity: 0.7;
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-[#fff1f2]">
+
+    <!-- Falling hearts and flowers -->
+    <div id="falling-emoji-container" style="position:fixed;top:0;left:0;width:100vw;height:100vh;z-index:1;pointer-events:none;"></div>
+
+    <div id="particles"></div>
+
+    <script>
+        // Falling hearts and flowers
+        const EMOJIS = ['💖', '💗', '💓', '💞', '💝', '🌸', '🌹', '🌷', '💐'];
+
+        function randomBetween(a, b) {
+            return Math.random() * (b - a) + a;
+        }
+
+        function createFallingEmoji() {
+            const emoji = document.createElement('span');
+            emoji.className = 'falling-emoji';
+            emoji.innerText = EMOJIS[Math.floor(Math.random() * EMOJIS.length)];
+            const left = randomBetween(0, 100);
+            const duration = randomBetween(4, 10);
+            const size = randomBetween(1.5, 3.2);
+            emoji.style.left = left + 'vw';
+            emoji.style.animationDuration = duration + 's';
+            emoji.style.fontSize = size + 'rem';
+            emoji.style.opacity = randomBetween(0.7, 1);
+            document.getElementById('falling-emoji-container').appendChild(emoji);
+            setTimeout(() => emoji.remove(), duration * 1000);
+        }
+        setInterval(createFallingEmoji, 500);
+    </script>
+    <!-- 1. Hero Section -->
+    <section class="min-h-screen flex flex-col items-center justify-center relative px-4 overflow-hidden pt-10">
+        <div class="z-10 text-center flex flex-col items-center">
+            <div class="mb-4">
+                <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet">
+                <div class="mb-4">
+                    <span style="
+                                        display: block;
+                                        font-family: 'Pacifico', cursive;
+                                        font-size: 3.2rem;
+                                        color: #e75480;
+                                        text-shadow: 2px 4px 8px #f8bbd0, 0 2px 0 #fff, 0 0px 8px #e11d48;
+                                        letter-spacing: 1.5px;
+                                        line-height: 1.1;
+                                    ">
+                                        Happy Valentine's<br>
+                                        <span style="position:relative;">
+                                            Day Oun
+                                            <span style="position:absolute;left:100%;top:-0.7em;">
+                                                <img src="https://em-content.zobj.net/source/microsoft-teams/363/cherry-blossom_1f338.png" alt="flower" style="width:32px;height:32px;vertical-align:middle;filter:drop-shadow(0 2px 4px #f9a8d4);margin-left:2px;"/>
+                                            </span>
+                    </span><br> sml B
+                    </span>
+                </div>
+            </div>
+            <div class="relative mb-8">
+                <div class="p-[4px] rounded-3xl bg-gradient-to-tr from-pink-300 via-pink-500 to-red-500 shadow-xl inline-block">
+                    <img src="Photo/IMG_20260211_215147_880.jpg" alt="Profile Photo" class="hero-profile relative z-10 bg-white" onerror="this.src='https://images.unsplash.com/photo-1518199266791-5375a83190b7?q=80&w=500&auto=format&fit=crop'">
+                </div>
+                <div class="absolute -bottom-4 -right-4 bg-white p-3 rounded-full shadow-lg z-20 border-2 border-pink-200">
+                    <span class="text-3xl">💖</span>
+                </div>
+            </div>
+
+            <h1 class="text-5xl md:text-7xl font-bold mb-4 text-gradient">អូននិ</h1>
+            <p class="text-xl md:text-2xl text-pink-600 font-medium mb-8">យើងស្រឡាញ់គ្នារយៈពេល៖</p>
+
+            <div class="flex flex-wrap gap-4 justify-center">
+                <div class="glass px-4 py-2 rounded-xl text-center min-w-[80px]">
+                    <span id="days" class="block text-2xl font-bold text-pink-600">00</span>
+                    <span class="text-xs uppercase text-gray-500">ថ្ងៃ</span>
+                </div>
+                <div class="glass px-4 py-2 rounded-xl text-center min-w-[80px]">
+                    <span id="hours" class="block text-2xl font-bold text-pink-500">00</span>
+                    <span class="text-xs uppercase text-gray-500">ម៉ោង</span>
+                </div>
+                <div class="glass px-4 py-2 rounded-xl text-center min-w-[80px]">
+                    <span id="mins" class="block text-2xl font-bold text-pink-500">00</span>
+                    <span class="text-xs uppercase text-gray-500">នាទី</span>
+                </div>
+                <div class="glass px-4 py-2 rounded-xl text-center min-w-[80px]">
+                    <span id="secs" class="block text-2xl font-bold text-red-500">00</span>
+                    <span class="text-xs uppercase text-gray-500">វិនាទី</span>
+                </div>
+            </div>
+            <p class="mt-6 text-sm text-pink-400 italic">ចាប់តាំងពីថ្ងៃទី ០៥ មករា ២០២៦</p>
+        </div>
+        <a href="#letter" class="absolute bottom-10 animate-bounce text-pink-600">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 13l-7 7m0 0l-7-7m7 7V3"></path></svg>
+        </a>
+    </section>
+
+    <!-- 2. Special Love Letter Section (NEW) -->
+    <section id="letter" class="py-24 px-6 max-w-4xl mx-auto fade-in">
+        <div class="glass p-8 md:p-16 rounded-[3rem] border-t-8 border-pink-500 bg-white/80 shadow-xl relative overflow-hidden">
+            <div class="absolute top-6 right-8 text-6xl opacity-20">✉️</div>
+
+            <h2 class="text-3xl md:text-4xl font-bold text-pink-600 mb-10 border-b pb-4 inline-block">ជូនចំពោះ អូននិ ❤️</h2>
+
+            <div class="text-lg md:text-xl text-gray-700 space-y-6 leading-relaxed">
+                <p class="love-letter-line">
+                    នៅថ្ងៃទិវានៃក្តីស្រឡាញ់នេះ បងសូមជូនពរអូនឲ្យសុខភាពកាន់តែល្អ ហើយមានសុភមង្គលជានិច្ច ជួបតែរឿងល្អៗ មានស្នាមញញឹមរាល់ថ្ងៃ និងសូមឲ្យក្តីស្រឡាញ់នៅជុំវិញអូនពេញទៅដោយភាពកក់ក្តៅ 💖
+                </p>
+
+                <p class="love-letter-line font-bold text-pink-600 italic">
+                    អូនសម្លាញ់! 14 កុម្ភះបងគ្មានរបស់ល្អជូនអូន ដូចគូរគេទេ ប៉ុន្តែបងមានតែសេចក្តីស្រឡាញ់ ភាពកក់ក្តៅ ស្មោះស្ម័គ្រជូនអូនប៉ុណ្ណោះ។ បងស្រលាញ់អូនខ្លាំងណាស់អូនសម្លាញ់។ ❤️❤️
+                </p>
+
+                <div class="py-6">
+                    <p class="love-letter-line">
+                        អូនគឺជាមនុស្សពិសេសម្នាក់ ដែលធ្វើឲ្យថ្ងៃធម្មតាក្លាយជាថ្ងៃមានន័យ 🌹 បងគ្រាន់តែចង់ឲ្យអូនដឹងថា… ការមានអូនចូលមកក្នុងជីវិតបង គឺជារឿងស្រស់ស្អាតបំផុតដែលបងមិនធ្លាប់គិតថានឹងបានជួប 💖
+                    </p>
+                </div>
+
+                <p class="love-letter-line bg-pink-50 p-6 rounded-2xl border-l-4 border-pink-400">
+                    អូនមិនមែនត្រឹមតែជាសង្សាររបស់បងទេ តែអូនជាមនុស្សដែលធ្វើឲ្យបងមានកម្លាំងចិត្ត ជាមនុស្សដែលធ្វើឲ្យបងញញឹម នៅពេលបងនឿយហត់ និងជាក្តីសុខស្ងប់ស្ងាត់ក្នុងបេះដូងបង 🥺🌹
+                </p>
+
+                <p class="love-letter-line">
+                    ហើយរាល់ពេលបងមើលទៅអូន បងមានអារម្មណ៍ថា ពិភពលោកនេះពិតជាស្រស់ស្អាតជាងមុន ព្រោះមានអូននៅក្បែរ 💘 បងស្រឡាញ់អូន ស្រឡាញ់ក្នុងគ្រប់ពេលវេលា ស្រឡាញ់ទាំងអស់ពីបេះដូងរបស់បង ❤️
+                </p>
+
+                <p class="love-letter-line text-rose-600 font-bold">
+                    បងសន្យាថា បងនឹងព្យាយាមធ្វើឲ្យអូនមានស្នាមញញឹមជានិច្ច នឹងនៅជាមួយអូន មើលថែអូន ស្រឡាញ់អូន ដូចដែលអូនសមនឹងទទួលបាន 🥰 អូនគឺជាក្តីស្រឡាញ់តែមួយរបស់បង។
+                </p>
+
+                <div class="pt-10 text-right">
+                    <p class="text-pink-500 font-bold text-xl">បងស្រឡាញ់អូនខ្លាំងណាស់</p>
+                    <p class="text-gray-400 mt-2">ពី បងសុភត្រា 💖</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. Reasons Section -->
+    <section id="reasons" class="py-24 px-6 max-w-5xl mx-auto fade-in">
+        <div class="text-center mb-16">
+            <h2 class="text-4xl font-bold text-gradient mb-4">ហេតុអ្វីបានជាបងស្រឡាញ់អូន?</h2>
+            <div class="h-1 w-24 bg-pink-500 mx-auto rounded-full"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+            <div class="reason-card glass p-8 rounded-[2rem] border-l-8 border-pink-500 relative group overflow-hidden">
+                <div class="absolute -right-4 -top-4 text-6xl opacity-10 group-hover:opacity-20 transition-opacity">😊</div>
+                <h3 class="text-2xl font-bold text-pink-600 mb-4 flex items-center">
+                    <span class="bg-pink-100 w-10 h-10 rounded-full flex items-center justify-center mr-3 text-lg">១</span> ស្នាមញញឹមដ៏ស្រស់ស្អាត
+                </h3>
+                <p class="text-gray-600 text-lg leading-relaxed">
+                    រាល់ពេលឃើញអូនញញឹម វាធ្វើឱ្យបងមានកម្លាំងចិត្ត និងភ្លេចអស់នូវរាល់ភាពនឿយហត់។
+                </p>
+            </div>
+
+            <div class="reason-card glass p-8 rounded-[2rem] border-l-8 border-rose-500 relative group overflow-hidden">
+                <div class="absolute -right-4 -top-4 text-6xl opacity-10 group-hover:opacity-20 transition-opacity">🤝</div>
+                <h3 class="text-2xl font-bold text-rose-600 mb-4 flex items-center">
+                    <span class="bg-rose-100 w-10 h-10 rounded-full flex items-center justify-center mr-3 text-lg">២</span> ការយល់ចិត្ត និងចិត្តល្អ
+                </h3>
+                <p class="text-gray-600 text-lg leading-relaxed">
+                    អូនតែងតែនៅក្បែរ និងយល់ពីបងជានិច្ច ទោះបីក្នុងកាលៈទេសៈណាក៏ដោយ។
+                </p>
+            </div>
+
+            <div class="reason-card glass p-8 rounded-[2rem] border-l-8 border-pink-400 relative group overflow-hidden">
+                <div class="absolute -right-4 -top-4 text-6xl opacity-10 group-hover:opacity-20 transition-opacity">✨</div>
+                <h3 class="text-2xl font-bold text-pink-500 mb-4 flex items-center">
+                    <span class="bg-pink-50 w-10 h-10 rounded-full flex items-center justify-center mr-3 text-lg">៣</span> ជាក្ដីសុខដ៏សាមញ្ញ
+                </h3>
+                <p class="text-gray-600 text-lg leading-relaxed">
+                    គ្រាន់តែបានជជែកលេងជាមួយអូន ក៏បងមានអារម្មណ៍ថាពិភពលោកនេះមានន័យណាស់ទៅហើយ។
+                </p>
+            </div>
+
+            <div class="reason-card glass p-8 rounded-[2rem] border-l-8 border-red-500 relative group overflow-hidden">
+                <div class="absolute -right-4 -top-4 text-6xl opacity-10 group-hover:opacity-20 transition-opacity">❤️</div>
+                <h3 class="text-2xl font-bold text-red-600 mb-4 flex items-center">
+                    <span class="bg-red-50 w-10 h-10 rounded-full flex items-center justify-center mr-3 text-lg">៤</span> អូនជាខ្លួនអូន
+                </h3>
+                <p class="text-gray-600 text-lg leading-relaxed">
+                    បងស្រឡាញ់អូន ព្រោះអូនគឺជាអូន ហើយគ្មាននរណាម្នាក់អាចមកជំនួសបានឡើយ។
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. Memories Section -->
+    <section class="py-24 px-4 bg-pink-50/50">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl font-bold text-gradient mb-4">អនុស្សាវរីយ៍ទរបស់យើង</h2>
+                <p class="text-pink-400 italic font-medium">"រាល់រូបភាព គឺជារឿងរ៉ាវនៃពួកយើង"</p>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <div class="glass p-3 rounded-2xl group hover:scale-105 transition-all">
+                    <div class="relative h-64 w-full bg-pink-100 rounded-xl overflow-hidden flex items-center justify-center border border-pink-200">
+                        <img src="Photo/IMG_20260211_215147_880.jpg" alt="រូបភាពទី 1" class="object-cover w-full h-full rounded-xl" style="max-height: 256px; object-position: center;" />
+                    </div>
+                </div>
+                <div class="glass p-3 rounded-2xl group hover:scale-105 transition-all">
+                    <div class="relative h-64 w-full bg-pink-100 rounded-xl overflow-hidden flex items-center justify-center border border-pink-200">
+                        <img src="Photo/IMG_20260211_215150_722.jpeg" alt="រូបភាពទី 2" class="w-full h-full rounded-xl object-contain bg-white" style="object-position: center;" />
+                    </div>
+                </div>
+                <div class="glass p-3 rounded-2xl group hover:scale-105 transition-all">
+                    <div class="relative h-64 w-full bg-pink-100 rounded-xl overflow-hidden flex items-center justify-center border border-pink-200">
+                        <img src="Photo/IMG_20260211_215155_625.png" alt="រូបភាពទី 3" class="object-cover w-full h-full rounded-xl" style="max-height: 256px; object-position: center;" />
+                    </div>
+                </div>
+                <div class="glass p-3 rounded-2xl group hover:scale-105 transition-all">
+                    <div class="relative h-64 w-full bg-pink-100 rounded-xl overflow-hidden flex items-center justify-center border border-pink-200">
+                        <img src="Photo/IMG_20260211_215214_916.jpg" alt="រូបភាពទី 4" class="object-cover w-full h-full rounded-xl" style="max-height: 256px; object-position: center;" />
+                    </div>
+                </div>
+                <div class="glass p-3 rounded-2xl group hover:scale-105 transition-all">
+                    <div class="relative h-64 w-full bg-pink-100 rounded-xl overflow-hidden flex items-center justify-center border border-pink-200">
+                        <img src="Photo/IMG_20260211_215217_033.jpg" alt="រូបភាពទី 5" class="object-cover w-full h-full rounded-xl" style="max-height: 256px; object-position: center;" />
+                    </div>
+                </div>
+                <div class="glass p-3 rounded-2xl group hover:scale-105 transition-all">
+                    <div class="relative h-64 w-full bg-pink-100 rounded-xl overflow-hidden flex items-center justify-center border border-pink-200">
+                        <img src="Photo/IMG_20260211_215220_868.jpg" alt="រូបភាពទី 6" class="object-cover w-full h-full rounded-xl" style="max-height: 256px; object-position: center;" />
+                    </div>
+                </div>
+                <div class="glass p-3 rounded-2xl group hover:scale-105 transition-all">
+                    <div class="relative h-64 w-full bg-pink-100 rounded-xl overflow-hidden flex items-center justify-center border border-pink-200">
+                        <img src="Photo/IMG_20260211_215225_462.jpg" alt="រូបភាពទី 7" class="object-cover w-full h-full rounded-xl" style="max-height: 256px; object-position: center;" />
+                    </div>
+                </div>
+                <div class="glass p-3 rounded-2xl group hover:scale-105 transition-all">
+                    <div class="relative h-64 w-full bg-pink-100 rounded-xl overflow-hidden flex items-center justify-center border border-pink-200">
+                        <img src="Photo/Messenger_creation_94C2399E-FFA2-4A52-B40A-41CE59B48C72~2.jpeg" alt="រូបភាពទី 8" class="object-cover w-full h-full rounded-xl" style="max-height: 256px; object-position: center;" />
+                    </div>
+                </div>
+                <div class="glass p-3 rounded-2xl group hover:scale-105 transition-all">
+                    <div class="relative h-64 w-full bg-pink-100 rounded-xl overflow-hidden flex items-center justify-center border border-pink-200">
+                        <img src="Photo/PXL_20260124_110518740.jpg" alt="រូបភាពទី 9" class="object-cover w-full h-full rounded-xl" style="max-height: 256px; object-position: center;" />
+                    </div>
+                </div>
+                <div class="glass p-3 rounded-2xl group hover:scale-105 transition-all">
+                    <div class="relative h-64 w-full bg-pink-100 rounded-xl overflow-hidden flex items-center justify-center border border-pink-200">
+                        <img src="Photo/PXL_20260126_043239052~2.jpg" alt="រូបភាពទី 10" class="object-cover w-full h-full rounded-xl" style="max-height: 256px; object-position: center;" />
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. Interactive Question -->
+    <section class="py-24 px-6 flex flex-col items-center justify-center relative fade-in">
+        <h2 class="text-3xl md:text-5xl font-bold text-center mb-16 text-pink-700">អូនស្រឡាញ់បងអត់? 🥺</h2>
+        <div class="flex flex-wrap gap-8 items-center justify-center min-h-[100px] w-full max-w-md">
+            <button class="bg-pink-600 hover:bg-pink-500 text-white px-10 py-4 rounded-full text-2xl font-bold shadow-lg transition-transform active:scale-95" onclick="celebrateLove()">
+                ស្រឡាញ់ ❤️
+            </button>
+            <button id="no-btn" class="bg-white border-2 border-pink-200 text-pink-400 px-10 py-4 rounded-full text-2xl font-bold shadow-sm" onmouseover="moveNoButton()" ontouchstart="moveNoButton()">
+                អត់ទេ 🙄
+            </button>
+        </div>
+    </section>
+
+    <!-- 6. Final Valentine Section -->
+    <section class="min-h-screen flex flex-col items-center justify-center p-6 text-center bg-gradient-to-b from-white to-pink-100">
+        <div class="max-w-4xl glass p-12 rounded-[3rem] border-4 border-pink-200 bg-white/95 shadow-2xl">
+            <h2 class="text-5xl md:text-7xl font-bold text-[#be123c] mb-8 leading-tight">
+                Happy Valentine’s Day<br> អូននិ 🥰
+            </h2>
+
+            <div class="space-y-8">
+                <p class="text-xl md:text-2xl text-gray-600 font-medium">
+                    បងស្រឡាញ់អូន មិនមែនត្រឹមតែថ្ងៃនេះទេ តែស្រឡាញ់រាល់ថ្ងៃ...
+                </p>
+
+                <h3 class="text-4xl md:text-5xl font-bold text-[#db2777] mb-4">
+                    ស្រឡាញ់អូនជារៀងរហូត 💘
+                </h3>
+
+                <p class="text-lg md:text-xl text-gray-500 font-medium">
+                    អូនគឺជាមនុស្សតែម្នាក់គត់ក្នុងបេះដូងរបស់បង 🙄❤️
+                </p>
+            </div>
+
+            <div class="mt-16 flex justify-center gap-10">
+                <div class="text-6xl filter drop-shadow-md">👫</div>
+                <div class="text-6xl filter drop-shadow-md">💍</div>
+                <div class="text-6xl filter drop-shadow-md">🏠</div>
+            </div>
+        </div>
+
+        <div class="mt-12 text-center">
+            <p class="text-pink-500 font-bold text-xl">
+                ពីបង សុភត្រា😊❤️ | Love Anniversary
+            </p>
+        </div>
+    </section>
+
+    <div id="love-modal" onclick="closeModal()">
+        <div class="glass p-10 rounded-[2.5rem] max-w-sm text-center border-4 border-pink-400 bg-white" onclick="event.stopPropagation()">
+            <div class="text-6xl mb-6">🥰✨</div>
+            <h3 class="text-3xl font-bold text-pink-600 mb-4">បងដឹងថាអូនស្រឡាញ់បង!</h3>
+            <p class="text-lg text-gray-600 mb-6">បងក៏ស្រឡាញ់អូនខ្លាំងបំផុតដែរ អូនសម្លាញ់! 💖</p>
+            <button class="bg-pink-600 text-white px-8 py-3 rounded-full font-bold" onclick="closeModal()">បិទ</button>
+        </div>
+    </div>
+
+    <script>
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) entry.target.classList.add('visible');
+            });
+        }, {
+            threshold: 0.1
+        });
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        function updateAnniversary() {
+            const startDate = new Date("January 5, 2026 00:00:00").getTime();
+            const now = new Date().getTime();
+            const diff = now - startDate;
+            document.getElementById("days").innerText = Math.floor(diff / (1000 * 60 * 60 * 24));
+            document.getElementById("hours").innerText = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            document.getElementById("mins").innerText = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            document.getElementById("secs").innerText = Math.floor((diff % (1000 * 60)) / 1000);
+        }
+        setInterval(updateAnniversary, 1000);
+        updateAnniversary();
+
+        function moveNoButton() {
+            const noBtn = document.getElementById('no-btn');
+            const x = Math.random() * (window.innerWidth - noBtn.offsetWidth - 100) + 50;
+            const y = Math.random() * (window.innerHeight - noBtn.offsetHeight - 100) + 50;
+            noBtn.style.position = 'fixed';
+            noBtn.style.left = x + 'px';
+            noBtn.style.top = y + 'px';
+        }
+
+        function celebrateLove() {
+            document.getElementById('love-modal').style.display = 'flex';
+            for (let i = 0; i < 30; i++) setTimeout(createParticle, i * 100);
+        }
+
+        function closeModal() {
+            document.getElementById('love-modal').style.display = 'none';
+        }
+
+        function createParticle() {
+            const p = document.createElement('div');
+            p.classList.add('particle');
+            p.innerHTML = ['❤️', '✨', '💖', '🍎', '🌹', '🦋'][Math.floor(Math.random() * 6)];
+            p.style.left = Math.random() * 100 + "vw";
+            p.style.fontSize = Math.random() * 20 + 10 + "px";
+            p.style.animationDuration = (Math.random() * 5 + 5) + "s";
+            document.getElementById('particles').appendChild(p);
+            setTimeout(() => p.remove(), 8000);
+        }
+
+        function updateImg(input, id) {
+            if (input.files && input.files[0]) {
+                const reader = new FileReader();
+                reader.onload = (e) => {
+                    const preview = document.getElementById(`preview-${id}`);
+                    preview.style.backgroundImage = `url(${e.target.result})`;
+                    preview.nextElementSibling.style.display = "none";
+                };
+                reader.readAsDataURL(input.files[0]);
+            }
+        }
+    </script>
+</body>
+
+</html>
